@@ -1,0 +1,989 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Teaquila ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500&display=swap');
+.video-section {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.video-section h2 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 40px;
+  color: #a44268;
+}
+
+.birthday-video {
+  width: 90%;
+  max-width: 650px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px #ae456d33;
+  margin-top: 20px;
+}
+:root {
+  --pink: #f5b6c9;
+  --rose: #c65c80;
+  --dark: #784052;
+  --cream: #fff8fa;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--cream);
+  color: var(--dark);
+  overflow-x: hidden;
+}
+
+button { cursor: pointer; font-family: inherit; }
+
+.bg {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(circle at 10% 20%, #ffe0e9, transparent 35%),
+    radial-gradient(circle at 90% 80%, #f9d9e4, transparent 35%),
+    #fff8fa;
+}
+
+#intro {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 25px;
+
+  background:
+    radial-gradient(circle at 20% 20%, #fff5f8, transparent 35%),
+    radial-gradient(circle at 80% 80%, #f8bfd2, transparent 40%),
+    linear-gradient(140deg, #fce2eb, #f1b4c9, #fbdce6);
+
+  transition: opacity 1s ease, visibility 1s ease;
+}
+
+#intro.hide {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.intro-heart {
+  font-size: 85px;
+  animation: beat 1.4s infinite;
+  filter: drop-shadow(0 5px 15px #c65c8055);
+}
+
+#intro h1 {
+  font: clamp(48px, 10vw, 75px) 'Dancing Script', cursive;
+  color: #a44268;
+  margin: 15px 0;
+}
+
+.intro-small {
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font-size: 11px;
+  color: #a65a78;
+}
+
+.intro-message {
+  font: italic 17px/1.8 'Playfair Display', serif;
+  max-width: 350px;
+  margin-bottom: 35px;
+  color: #784052;
+}
+
+.music-main-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  padding: 20px 42px;
+  min-width: 260px;
+  border: 1px solid #ffffffaa;
+  border-radius: 60px;
+  color: white;
+  background: linear-gradient(120deg, #d87596, #ae456d);
+  box-shadow: 0 10px 35px #ae456d66;
+  font-size: 19px;
+  font-weight: 500;
+  animation: musicGlow 2s infinite;
+  transition: .3s;
+}
+
+.music-main-btn:hover {
+  transform: scale(1.07);
+}
+
+.music-icon {
+  font-size: 27px;
+}
+
+.intro-bottom {
+  margin-top: 35px;
+  font: 17px 'Dancing Script', cursive;
+  color: #a44268;
+}
+
+@keyframes musicGlow {
+  0%, 100% {
+    box-shadow: 0 10px 25px #ae456d44;
+  }
+  50% {
+    box-shadow: 0 10px 45px #ae456d99;
+  }
+}
+.intro-heart {
+  font-size: 75px;
+  animation: beat 1.4s infinite;
+}
+
+#intro h1 {
+  font: 65px 'Dancing Script', cursive;
+  color: #a44268;
+  margin: 20px 0;
+}
+
+#intro p {
+  font: italic 17px 'Playfair Display', serif;
+  margin-bottom: 28px;
+}
+
+.btn {
+  padding: 14px 30px;
+  border: none;
+  border-radius: 40px;
+  color: white;
+  background: linear-gradient(120deg,#d87596,#ae456d);
+  box-shadow: 0 8px 25px #c65d7b44;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px #c65d7b66;
+}
+
+@keyframes beat {
+  50% { transform: scale(1.2); }
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+}
+
+.logo {
+  font: 30px 'Dancing Script', cursive;
+  color: var(--rose);
+}
+
+.music {
+  padding: 10px 17px;
+  border: 1px solid var(--pink);
+  border-radius: 30px;
+  background: white;
+  color: var(--rose);
+}
+
+.hero {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.small {
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #bd7890;
+}
+
+.hero h1 {
+  font: clamp(65px,12vw,115px) 'Dancing Script',cursive;
+  color: #b34f73;
+  margin: 20px 0;
+  animation: appear 2s ease;
+}
+
+.hero h2 {
+  font: italic clamp(19px,4vw,27px) 'Playfair Display',serif;
+  font-weight: 400;
+}
+
+.hero p {
+  max-width: 570px;
+  font-size: 14px;
+  line-height: 2;
+  margin: 25px auto;
+  color: #936b7c;
+}
+
+section {
+  padding: 80px 7%;
+  text-align: center;
+}
+
+.title {
+  font: clamp(40px,7vw,60px) 'Dancing Script',cursive;
+  color: #aa4c70;
+  margin: 15px 0 30px;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Birthday countdown */
+
+.countdown {
+  max-width: 700px;
+  margin: auto;
+  padding: 35px 20px;
+  border-radius: 25px;
+  background: linear-gradient(135deg,#f8d9e3,#fcecf1);
+  box-shadow: 0 10px 35px #c989a522;
+}
+
+.countdown h3 {
+  font: 25px 'Playfair Display',serif;
+  margin-bottom: 25px;
+}
+
+.timer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.time {
+  min-width: 85px;
+  padding: 15px 10px;
+  background: #ffffffb9;
+  border-radius: 15px;
+}
+
+.time strong {
+  display: block;
+  font: 42px 'Dancing Script',cursive;
+  color: var(--rose);
+}
+
+.time span {
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* Birthday cake */
+
+.cake {
+  font-size: 100px;
+  margin: 20px;
+  animation: beat 2s infinite;
+}
+
+.cake-message {
+  max-width: 600px;
+  margin: auto;
+  line-height: 2;
+  color: #956d7d;
+}
+
+/* Letter */
+
+.envelope-area {
+  display: flex;
+  justify-content: center;
+  margin: 50px auto 25px;
+  perspective: 800px;
+}
+
+.envelope {
+  width: 260px;
+  height: 170px;
+  background: #e99bb3;
+  position: relative;
+  cursor: pointer;
+  border-radius: 5px;
+  box-shadow: 0 12px 35px #bd718d55;
+}
+
+.envelope::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #d77f9c;
+  clip-path: polygon(0 0,50% 60%,100% 0);
+  transform-origin: top;
+  transition: .8s;
+  z-index: 3;
+}
+
+.envelope::after {
+  content: "💌";
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  font-size: 35px;
+  z-index: 4;
+}
+
+.envelope.open::before {
+  transform: rotateX(180deg);
+}
+
+.envelope.open::after { opacity: 0; }
+
+.paper {
+  position: absolute;
+  bottom: 5px;
+  left: 6%;
+  width: 88%;
+  height: 130px;
+  background: #fffaf5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font: 24px 'Dancing Script',cursive;
+  color: var(--rose);
+  transition: .8s;
+}
+
+.envelope.open .paper {
+  transform: translateY(-110px);
+}
+
+.letter {
+  display: none;
+  max-width: 720px;
+  margin: 30px auto;
+  padding: 35px;
+  background: white;
+  border: 1px solid #f2d1dc;
+  border-radius: 18px;
+  text-align: left;
+  box-shadow: 0 10px 40px #dba5b322;
+  animation: appear 1s;
+}
+
+.letter h3 {
+  text-align: center;
+  font: 38px 'Dancing Script',cursive;
+  color: var(--rose);
+  margin-bottom: 25px;
+}
+
+.letter p {
+  font: 17px/2 'Playfair Display',serif;
+  color: #765064;
+}
+
+.signature {
+  text-align: right;
+  margin-top: 25px;
+  font: 30px 'Dancing Script',cursive;
+  color: var(--rose);
+}
+
+/* Gallery */
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 25px;
+  max-width: 950px;
+  margin: auto;
+}
+
+.photo-card {
+  padding: 12px 12px 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px #d89aab33;
+  transform: rotate(-2deg);
+  transition: .3s;
+}
+
+.photo-card:nth-child(even) { transform: rotate(2deg); }
+.photo-card:hover { transform: rotate(0) translateY(-8px); }
+
+.photo {
+  min-height: 230px;
+  height: auto;
+  background: linear-gradient(135deg,#f8d8e3,#eeb3c6);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.photo-card p {
+  font: 24px 'Dancing Script',cursive;
+  margin-top: 12px;
+  color: var(--rose);
+}
+
+/* Surprise */
+
+.surprise {
+  max-width: 650px;
+  margin: auto;
+  padding: 35px;
+  background: #fce5ec;
+  border-radius: 20px;
+}
+
+#surpriseMessage {
+  display: none;
+  font: 30px/1.7 'Dancing Script',cursive;
+  color: #a84368;
+  margin-top: 25px;
+  animation: appear 1s;
+}
+
+/* Floating hearts */
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  pointer-events: none;
+  z-index: 10;
+  animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* Confetti */
+
+.confetti {
+  position: fixed;
+  top: -20px;
+  z-index: 50;
+  pointer-events: none;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+footer {
+  background: #f8e1e9;
+  text-align: center;
+  padding: 45px 20px;
+  line-height: 2;
+  color: #966c7e;
+}
+
+footer strong {
+  font: 28px 'Dancing Script',cursive;
+  color: var(--rose);
+}
+
+@media(max-width:600px) {
+  #intro h1 { font-size: 50px; }
+  section { padding: 65px 6%; }
+  .letter { padding: 25px 20px; }
+  .time { min-width: 65px; }
+  .time strong { font-size: 32px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<!-- OPENING -->
+<div id="intro">
+  <div class="intro-heart">💗</div>
+
+  <p class="intro-small">A little surprise from Dudu</p>
+
+  <h1>Hey, Anju!</h1>
+
+  <p class="intro-message">
+    Enter a little world of love,
+    only for you sanu😋.
+  </p>
+
+  <button class="music-main-btn" onclick="enterWebsite()">
+    <span class="music-icon">💞</span>
+    <span id="introButtonText">Open your Birthday Surprise ♡</span>
+  </button>
+
+  <p class="intro-bottom">Made with love, just for you ❤️</p>
+</div><nav>
+  <div class="logo">For My Teaquila ♡</div>
+  <button class="music" onclick="toggleMusic()" id="musicBtn">
+    ♫ Play Music
+  </button>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="small">24 December · A day worth celebrating</div>
+  <h1>Happy Birthday!</h1>
+  <h2>To my favourite person, Sanu ❣️</h2>
+  <p>
+    Today is not just another date on the calendar.
+    It is the day someone incredibly special came
+    into this world. And I am so grateful that
+    our paths crossed.
+  </p>
+  <button class="btn" onclick="document.getElementById('letterSection').scrollIntoView({behavior:'smooth'})">
+    There's something for you 💌
+  </button>
+</header>
+
+<!-- COUNTDOWN -->
+<section>
+  <div class="small">Counting down to your special day</div>
+  <h2 class="title">Your Day Is Almost Here!</h2>
+
+  <div class="countdown">
+    <h3 id="countTitle">Until Teaquila's Birthday ❤️</h3>
+    <div class="timer">
+      <div class="time"><strong id="days">00</strong><span>DAYS</span></div>
+      <div class="time"><strong id="hours">00</strong><span>HOURS</span></div>
+      <div class="time"><strong id="minutes">00</strong><span>MINUTES</span></div>
+      <div class="time"><strong id="seconds">00</strong><span>SECONDS</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CAKE -->
+<section>
+  <div class="small">A little celebration</div>
+  <h2 class="title">Make A Wish, Birthday Dalli! 🎂</h2>
+
+  <div class="cake">🎂</div>
+
+  <div class="cake-message">
+    Another year of growing, learning, laughing
+    and becoming an even more wonderful person.
+
+    <br><br>
+    You deserve beautiful mornings, peaceful nights,
+    genuine happiness and countless reasons to smile.
+  </div>
+
+  <br>
+  <button class="btn" onclick="celebrate()">
+    Celebrate Your Day Babee! 🎉
+  </button>
+</section>
+
+<!-- EMOTIONAL LETTER -->
+<section id="letterSection">
+  <div class="small">A letter from the heart</div>
+  <h2 class="title">Something I Want You To Know</h2>
+
+  <p style="font-size:13px;color:#a77d8e;">
+    Tap the envelope. This one's special.
+  </p>
+
+  <div class="envelope-area">
+    <div class="envelope" id="envelope" onclick="openLetter()">
+      <div class="paper">Just for you, Sanu ♡</div>
+    </div>
+  </div>
+
+  <div class="letter" id="letter">
+    <h3>My Dearest Anju Babeeeeee,</h3>
+
+    <p>
+      First of all, Happy Birthday, my love, my life, my everything. 💘
+
+      <br><br>
+
+      I wish I could put into words just how grateful
+      I am that you exist and that I get to share
+      a part of this beautiful journey with you.
+
+      <br><br>
+
+      Thank you for being you. Thank you for your
+      presence, your smile, your little ways of
+      making ordinary moments special, and for
+      being someone I can call mine.
+
+      <br><br>
+
+      I don't think you realise how much happiness
+      your existence brings into my life.
+      Sometimes, even the smallest things remind
+      me how lucky I am to have you.
+
+      <br><br>
+
+      I know life will have its ups and downs.
+      We will have new things to learn, dreams
+      to chase and countless memories to make.
+      But I hope we continue choosing kindness,
+      understanding and each other through it all.
+
+      <br><br>
+
+      On your birthday, I don't just wish you
+      another year of life. I wish you a year
+      filled with peace, beautiful opportunities,
+      genuine laughter and everything your
+      heart has quietly hoped for.
+
+      <br><br>
+
+      Please never forget that you are loved,
+      appreciated and valued.
+
+      <br><br>
+
+      And if I could make one wish today,
+      it would be to see you happy, not just
+      on your birthday, but on all the ordinary
+      days in between.
+
+      <br><br>
+
+      Thank you for being a beautiful part
+      of my story.
+
+      <br><br>
+
+      Happy Birthday, Dalli.
+      I love you mero buriii😭💞
+    </p>
+
+    <div class="signature">
+      Always yours,<br>
+      Little Nani🥹🫠
+    </div>
+  </div>
+</section>
+
+<!-- MEMORIES -->
+<section>
+  <div class="small">Little moments, big feelings</div>
+  <h2 class="title">Our Little World 📸</h2>
+
+  <p style="margin-bottom:30px;color:#997487;">
+    A few memories that deserve a permanent place.
+  </p>
+
+  <div class="gallery">
+    <div class="photo-card">
+      <div class="photo">
+        <img src="img1.jpg" alt="Our memory one">
+      </div>
+      <p>My favourite memory ♡</p>
+    </div>
+
+    <div class="photo-card">
+      <div class="photo">
+        <img src="a.jpg" alt="Our memory two">
+      </div>
+      <p>A moment to remember</p>
+    </div>
+
+    <div class="photo-card">
+      <div class="photo">
+        <img src="f.jpg" alt="Our memory three">
+      </div>
+      <p>Us, being us ❤️</p>
+    </div>
+  </div>
+<div class="photo-card">
+      <div class="photo">
+        <img src="g.jpg" alt="Our memory three">
+      </div>
+      <p>My fav moment and photo 🫠</p>
+    </div>
+  </div>
+  <div class="photo-card">
+      <div class="photo">
+        <img src="m.jpg" alt="Our memory three">
+      </div>
+      <p>Most stunning!😝😍</p>
+    </div>
+  </div>
+  <div class="photo-card">
+      <div class="photo">
+        <img src= "fav.jpg" alt="Our memory three">
+      </div>
+      <p>All time favourite 💟</p>
+    </div>
+  </div>
+  
+
+  </section>
+
+<!-- SURPRISE -->
+<section>
+  <div class="small">One final surprise</div>
+  <h2 class="title">A Little Reminder...</h2>
+
+  <div class="surprise">
+    <p style="font:18px/1.8 'Playfair Display',serif;">
+      Before you leave, there is one last
+      little message waiting for you.
+    </p>
+
+    <br>
+    <button class="btn" onclick="showSurprise()">
+      Open Your Final Surprise 🎀
+    </button>
+
+    <div id="surpriseMessage">
+      Tequila,
+
+      <br><br>
+
+      Out of all the beautiful things
+      life has given me, meeting you
+      is one I will always be thankful for.
+
+      <br><br>
+
+      No matter how many birthdays pass,
+      I hope we never run out of reasons
+      to smile together.
+
+      <br><br>
+
+      Here's to you, to us, and to all
+      the beautiful chapters yet to come.
+
+      <br><br>
+
+      Happy Birthday, my favourite person.
+
+      <br>
+      With all my love, DuDu. ❤️
+    </div>
+  </div>
+  <vedio>
+    <section class="video-section">
+  <h2>A Little Memory ♡</h2>
+  <p>Some moments are worth watching again
+  best one though.</p>
+
+  <video controls playsinline class="birthday-video">
+    <source src="c.mp4" type="video/mp4">
+    Your browser does not support video playback.
+</section>
+</vedio>
+
+</section>
+
+
+<footer>
+  <strong>Made with all my love 💕</strong>
+  <p>For Teaquila, from Dudu.</p>
+  <p>24 December will always be a special day.</p>
+  <p>Some people are gifts in themselves. ♡</p>
+</footer>
+
+<audio id="music" loop>
+  <source src="te.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+// OPEN WEBSITE
+const music = document.getElementById("music");
+const musicBtn = document.getElementById("musicBtn");
+
+let playing = false;
+
+async function enterWebsite() {
+
+  try {
+    await music.play();
+
+    playing = true;
+    musicBtn.textContent = "♫ Pause Music";
+
+  } catch (error) {
+
+    playing = false;
+    musicBtn.textContent = "♫ Play Music";
+
+  }
+
+  document.getElementById("intro").classList.add("hide");
+}
+
+// COUNTDOWN TO NEXT DECEMBER 24
+function updateCountdown() {
+  const now = new Date();
+  let year = now.getFullYear();
+
+  let target = new Date(year, 11, 24, 0, 0, 0);
+
+  if (now >= target) {
+    target = new Date(year + 1, 11, 24, 0, 0, 0);
+  }
+
+  const difference = target - now;
+
+  const days = Math.floor(difference / 86400000);
+  const hours = Math.floor((difference % 86400000) / 3600000);
+  const minutes = Math.floor((difference % 3600000) / 60000);
+  const seconds = Math.floor((difference % 60000) / 1000);
+
+  document.getElementById("days").textContent =
+    String(days).padStart(2, "0");
+
+  document.getElementById("hours").textContent =
+    String(hours).padStart(2, "0");
+
+  document.getElementById("minutes").textContent =
+    String(minutes).padStart(2, "0");
+
+  document.getElementById("seconds").textContent =
+    String(seconds).padStart(2, "0");
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+// FLOATING HEARTS
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+
+  const options = ["♡", "♥", "💕", "🌸"];
+  heart.textContent =
+    options[Math.floor(Math.random() * options.length)];
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (15 + Math.random() * 22) + "px";
+  heart.style.color = "#e58aa8";
+  heart.style.animationDuration = (6 + Math.random() * 5) + "s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 12000);
+}
+
+setInterval(createHeart, 700);
+
+// OPEN LETTER
+let opened = false;
+
+function openLetter() {
+  if (opened) return;
+  opened = true;
+
+  document.getElementById("envelope").classList.add("open");
+
+  setTimeout(() => {
+    const letter = document.getElementById("letter");
+    letter.style.display = "block";
+    letter.scrollIntoView({
+      behavior: "smooth",
+      block: "center"
+    });
+  }, 850);
+}
+
+// CONFETTI
+function celebrate() {
+  const symbols = ["🎉", "💗", "✨", "🌸", "🎊"];
+
+  for (let i = 0; i < 70; i++) {
+    const piece = document.createElement("div");
+    piece.className = "confetti";
+    piece.textContent =
+      symbols[Math.floor(Math.random() * symbols.length)];
+
+    piece.style.left = Math.random() * 100 + "vw";
+    piece.style.fontSize = (12 + Math.random() * 20) + "px";
+    piece.style.animationDuration = (3 + Math.random() * 4) + "s";
+
+    document.body.appendChild(piece);
+
+    setTimeout(() => piece.remove(), 8000);
+  }
+}
+
+// FINAL SURPRISE
+function showSurprise() {
+  const message = document.getElementById("surpriseMessage");
+
+  message.style.display = "block";
+  celebrate();
+
+  message.scrollIntoView({
+    behavior: "smooth",
+    block: "center"
+  });
+}
+
+// MUSIC
+async function toggleMusic() {
+
+  if (!playing) {
+
+    try {
+      await music.play();
+      playing = true;
+      musicBtn.textContent = "♫ Pause Music";
+
+    } catch (error) {
+      musicBtn.textContent = "♫ Play Music";
+    }
+
+  } else {
+
+    music.pause();
+    playing = false;
+    musicBtn.textContent = "♫ Play Music";
+
+  }
+}
+</script>
+
+</body>
+</html>
